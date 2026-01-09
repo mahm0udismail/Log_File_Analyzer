@@ -1,0 +1,10 @@
+# Core dependencies (none required - uses only Python standard library)
+
+# Development dependencies (optional)
+# Uncomment if you want to use these tools
+
+# pytest>=7.0.0           # Alternative test runner
+# pytest-cov>=4.0.0       # Code coverage for pytest
+# black>=23.0.0           # Code formatter
+# flake8>=6.0.0           # Linting
+# mypy>=1.0.0             # Type checking
